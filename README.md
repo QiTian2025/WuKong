@@ -9,7 +9,7 @@
 
 **📚 [ 重磅研究 ]**：  
 
-· 2026年6月10日发布《第无穷次数学危机——论实无穷预设下的悖论生成定理》.pdf 【[点击阅读](https://github.com/QiTian2025/WuKong/tree/main/其他研究/《第无穷次数学危机》)】  
+· 2026年6月10日发布《第无穷次数学危机》.pdf 【[点击阅读](https://github.com/QiTian2025/WuKong/tree/main/其他研究/《第无穷次数学危机》)】  
 
 
 ## 简介
